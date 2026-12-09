@@ -1,21 +1,27 @@
 [
   {
-    "name": "Project name",
+    "name": "Pixel Chat",
     "year": "2026",
-    "summary": "One or two sentences on what it does and why it's interesting.",
-    "tech": ["Python", "React"],
+    "summary": "An Android chat app that runs Google's Gemma 4 E2B model fully offline on a Pixel 7. Built in Kotlin with Jetpack Compose and LiteRT-LM. The model loads in under 20 seconds and generates about 15 tokens per second.",
+    "tech": ["Kotlin", "Jetpack Compose", "LiteRT-LM", "Gemma 4"],
     "links": [
-      { "label": "code", "url": "https://github.com/your-github/project" },
-      { "label": "write-up", "url": "/posts/hello-world/" }
+      { "label": "write-up", "url": "/posts/letting-claude-drive-my-pixel/" }
     ]
   },
   {
-    "name": "Another project",
-    "year": "2025",
-    "summary": "Replace these entries with your own projects in src/_data/projects.json.",
-    "tech": ["TypeScript"],
+    "name": "Home Kubernetes server",
+    "year": "2026",
+    "summary": "A self-hosted Kubernetes cluster at home that ran my apps and this site. GitHub Actions on a self-hosted runner built Docker images and rolled them out with kubectl. Kustomize kept dev and prod in separate namespaces, Sealed Secrets kept credentials encrypted in Git, and a Cloudflare Tunnel served it to the web.",
+    "tech": ["Kubernetes", "Docker", "Kustomize", "GitHub Actions", "Sealed Secrets", "Cloudflare Tunnel"],
+    "links": []
+  },
+  {
+    "name": "LearnToGrow",
+    "year": "2026",
+    "summary": "A quiz app that uses a local LLM to write practice questions mapped to California Common Core standards. A FastAPI and PostgreSQL backend calls Ollama to generate questions, adds GeoGebra diagrams for math, and tracks each student's progress. The React and TypeScript frontend has student, parent and admin views.",
+    "tech": ["Python", "FastAPI", "PostgreSQL", "Ollama", "React", "TypeScript"],
     "links": [
-      { "label": "code", "url": "https://github.com/your-github/another-project" }
+      { "label": "code", "url": "https://github.com/learnmv/learntogrow" }
     ]
   }
 ]
