@@ -10,4 +10,4 @@ Most of what I make runs on hardware I own. I ran this site and my LearnToGrow q
 
 Right now I'm learning how large language models work by running them on my own machines and on small devices. I write here about what I build, what breaks and what I learn along the way.
 
-**Elsewhere:** [GitHub]({{ site.github }})
+**Elsewhere:** [GitHub]({{ site.github }}) · [LinkedIn]({{ site.linkedin }})

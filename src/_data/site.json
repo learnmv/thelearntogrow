@@ -4,13 +4,24 @@
   "url": "https://thelearntogrow.com",
   "author": "Mahesh Varma Dommaraju",
   "tagline": "Software engineer. Writing about the things I build and learn.",
-  "email": "you@example.com",
   "github": "https://github.com/learnmv",
-  "linkedin": "https://www.linkedin.com/in/your-linkedin",
+  "linkedin": "https://www.linkedin.com/in/maheshtechx",
   "nav": [
-    { "label": "Blog", "url": "/" },
-    { "label": "Projects", "url": "/projects/" },
-    { "label": "Resume", "url": "/resume/" },
-    { "label": "About", "url": "/about/" }
+    {
+      "label": "Blog",
+      "url": "/"
+    },
+    {
+      "label": "Projects",
+      "url": "/projects/"
+    },
+    {
+      "label": "Resume",
+      "url": "/resume/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    }
   ]
 }
