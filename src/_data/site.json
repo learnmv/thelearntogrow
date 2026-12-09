@@ -2,10 +2,10 @@
   "title": "thelearntogrow",
   "description": "Notes on what I'm building and learning.",
   "url": "https://thelearntogrow.com",
-  "author": "Your Name",
+  "author": "Mahesh Varma Dommaraju",
   "tagline": "Software engineer. Writing about the things I build and learn.",
   "email": "you@example.com",
-  "github": "https://github.com/your-github",
+  "github": "https://github.com/learnmv",
   "linkedin": "https://www.linkedin.com/in/your-linkedin",
   "nav": [
     { "label": "Blog", "url": "/" },
