@@ -9,11 +9,11 @@ permalink: /resume/
 
 ## Summary
 
-Engineer at Apple building LLM-powered developer tools. I fine-tune open models with LoRA, build retrieval-augmented chatbots and MCP servers, and write the Python data tooling and APIs behind them. Earlier, I built backend data pipelines at FactSet and SAP ABAP modules at Infosys.
+AI Engineer at Apple building LLM-powered developer tools. I fine-tune open models with LoRA, build retrieval-augmented chatbots and MCP servers, and write the Python data tooling and APIs behind them. Earlier, I built backend data pipelines at FactSet and SAP ABAP modules at Infosys.
 
 ## Experience
 
-### Engineer, Apple (Oct 2025 to present)
+### AI Engineer, Apple (Oct 2025 to present)
 
 - Built an MCP server in Python on Anthropic's Claude API that pulls internal test results data when a test fails, analyzes it, and returns a plain-language failure reason, so users can fix issues themselves instead of emailing the team.
 - Fine-tuned Gemma 4 with LoRA on logs collected from a range of devices to produce more accurate failure explanations.
@@ -27,7 +27,7 @@ Engineer at Apple building LLM-powered developer tools. I fine-tune open models 
 - Built backend APIs to collect news content from external sources and deliver it to downstream platform services.
 - Implemented data refinement steps such as parsing, deduplication and validation so news data was accurate and ready to display to clients.
 
-### Senior Software Engineer / Software Engineer, Infosys (2019 to Apr 2022)
+### Senior Software Engineer / Software Engineer, Infosys (Sep 2019 to Apr 2022)
 
 - Developed and enhanced SAP HR (HCM) modules in ABAP, from requirements through testing and release.
 - Built Core Data Services (CDS) views to model HR data and expose it for reporting.
