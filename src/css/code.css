@@ -1,0 +1,16 @@
+/* Small syntax-highlighting theme for code blocks, light and dark. */
+.token.comment, .token.prolog, .token.doctype, .token.cdata { color: #6a737d; font-style: italic; }
+.token.keyword, .token.boolean, .token.important, .token.atrule { color: #8a3ab9; }
+.token.string, .token.char, .token.attr-value, .token.regex { color: #2f6f4f; }
+.token.number, .token.constant, .token.symbol { color: #b35900; }
+.token.function, .token.class-name, .token.builtin { color: #1f5fa8; }
+.token.operator, .token.punctuation { color: #57606a; }
+.token.tag, .token.selector, .token.property { color: #a0306b; }
+@media (prefers-color-scheme: dark) {
+  .token.keyword, .token.boolean, .token.important, .token.atrule { color: #d2a8ff; }
+  .token.string, .token.char, .token.attr-value, .token.regex { color: #7cc29b; }
+  .token.number, .token.constant, .token.symbol { color: #ffa657; }
+  .token.function, .token.class-name, .token.builtin { color: #79c0ff; }
+  .token.operator, .token.punctuation { color: #9aa1a8; }
+  .token.tag, .token.selector, .token.property { color: #ff7b9c; }
+}

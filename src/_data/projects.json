@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Project name",
+    "year": "2026",
+    "summary": "One or two sentences on what it does and why it's interesting.",
+    "tech": ["Python", "React"],
+    "links": [
+      { "label": "code", "url": "https://github.com/your-github/project" },
+      { "label": "write-up", "url": "/posts/hello-world/" }
+    ]
+  },
+  {
+    "name": "Another project",
+    "year": "2025",
+    "summary": "Replace these entries with your own projects in src/_data/projects.json.",
+    "tech": ["TypeScript"],
+    "links": [
+      { "label": "code", "url": "https://github.com/your-github/another-project" }
+    ]
+  }
+]

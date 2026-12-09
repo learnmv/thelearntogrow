@@ -1,0 +1,16 @@
+{
+  "title": "thelearntogrow",
+  "description": "Notes on what I'm building and learning.",
+  "url": "https://thelearntogrow.com",
+  "author": "Your Name",
+  "tagline": "Software engineer. Writing about the things I build and learn.",
+  "email": "you@example.com",
+  "github": "https://github.com/your-github",
+  "linkedin": "https://www.linkedin.com/in/your-linkedin",
+  "nav": [
+    { "label": "Blog", "url": "/" },
+    { "label": "Projects", "url": "/projects/" },
+    { "label": "Resume", "url": "/resume/" },
+    { "label": "About", "url": "/about/" }
+  ]
+}
