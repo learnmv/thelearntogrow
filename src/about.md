@@ -4,10 +4,10 @@ title: About
 permalink: /about/
 ---
 
-<p class="placeholder">Placeholder: replace this page with a few lines about you, in your own words.</p>
+Hi, I'm Mahesh Varma Dommaraju, a software engineer who learns by building.
 
-Hi, I'm Mahesh Varma Dommaraju. A short paragraph on what you work on, what you care about, and what you write about here.
+Most of what I make runs on hardware I own. I ran this site and my LearnToGrow quiz app on a home server with Kubernetes, until the server went down and I moved the site to Cloudflare. Lately I've been building Pixel Chat, an Android app that runs a small language model fully offline on my Pixel 7.
 
-A second paragraph on your background, if it helps: where you've worked or studied, and what you're learning now.
+Right now I'm learning how large language models work by running them on my own machines and on small devices. I write here about what I build, what breaks and what I learn along the way.
 
-**Elsewhere:** [GitHub]({{ site.github }}) · [LinkedIn]({{ site.linkedin }}) · [Email](mailto:{{ site.email }})
+**Elsewhere:** [GitHub]({{ site.github }})
