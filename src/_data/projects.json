@@ -5,7 +5,7 @@
     "summary": "An Android chat app that runs Google's Gemma 4 E2B model fully offline on a Pixel 7. Built in Kotlin with Jetpack Compose and LiteRT-LM. The model loads in under 20 seconds and generates about 15 tokens per second.",
     "tech": ["Kotlin", "Jetpack Compose", "LiteRT-LM", "Gemma 4"],
     "links": [
-      { "label": "write-up", "url": "/posts/letting-claude-drive-my-pixel/" }
+      { "label": "write-up", "url": "/posts/pixel-chat-offline-ai/" }
     ]
   },
   {
