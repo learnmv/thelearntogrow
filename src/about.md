@@ -4,10 +4,14 @@ title: About
 permalink: /about/
 ---
 
-Hi, I'm Mahesh Varma Dommaraju, a software engineer who learns by building.
+Hi, I'm Mahesh Varma Dommaraju, an AI engineer at Apple. I fine-tune language models and build data tools for the Apple Music app.
 
-Most of what I make runs on hardware I own. I ran this site and my LearnToGrow quiz app on a home server with Kubernetes, until the server went down and I moved the site to Cloudflare. Lately I've been building Pixel Chat, an Android app that runs a small language model fully offline on my Pixel 7.
+At work I've built an MCP server that explains failed tests in plain language using an LLM, a chatbot that answers users' questions from our docs, and a LoRA fine-tune of Gemma on device logs.
 
-Right now I'm learning how large language models work by running them on my own machines and on small devices. I write here about what I build, what breaks and what I learn along the way.
+Outside work I build on hardware I own. [Pixel Chat](/posts/pixel-chat-offline-ai/) runs Gemma fully offline on my Pixel 7, and I ran this site and my LearnToGrow quiz app on a home Kubernetes server.
+
+Before Apple, I did a Master's in Computer Science at Wright State and worked as a software engineer at FactSet and Infosys in India.
+
+I write here about what I build, what breaks and what I learn.
 
 **Elsewhere:** [GitHub]({{ site.github }}) · [LinkedIn]({{ site.linkedin }})
