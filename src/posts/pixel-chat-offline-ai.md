@@ -53,6 +53,11 @@ The first version had the basics: live replies, a stop button, follow-up questio
 
 Gemma loaded in under 20 seconds and wrote about 15 tokens per second. (A token is a word or part of a word.) A long trip plan took 36 seconds.
 
+<figure class="shots shots-one">
+<img src="/images/pixel-chat/chat-streaming.webp" width="720" height="1470" loading="lazy" alt="Pixel Chat on the Pixel 7: the question Plan a 3-day trip to Chicago, with a half-written itinerary and a stop button">
+<figcaption>A reply partway through. The text appears as Gemma writes it, and the square button stops it.</figcaption>
+</figure>
+
 ### Version 0.2: Web search
 
 Gemma doesn't know about recent events, so we added search. Gemma decided when it was needed. A hidden browser then read the search results and the top two pages, and Gemma answered with sources.
@@ -69,6 +74,12 @@ Next, I wanted to type "install Duolingo" and have the app help.
 Simple commands are caught by pattern matching, which is instant. For something looser, like "can you get me the Spotify app," Gemma decides whether I want to install an app, remove one, or just chat.
 
 Android doesn't let an ordinary app install or remove others silently. Pixel Chat opens the right screen, and I make the final tap. For built-in apps like Chrome, it opens the settings page where I can disable them.
+
+<figure class="shots">
+<img src="/images/pixel-chat/install-chat.webp" width="720" height="1100" loading="lazy" alt="Pixel Chat after the message Install Duolingo, saying it opened the Play Store">
+<img src="/images/pixel-chat/install-play-store.webp" width="720" height="1100" loading="lazy" alt="The Play Store search for Duolingo, showing its Install button">
+<figcaption>Asking for Duolingo (left) opens its Play Store search (right). The last tap on Install is mine.</figcaption>
+</figure>
 
 ### Version 0.4: Taking web search out
 
@@ -87,6 +98,12 @@ Contents.of(Content.ImageBytes(image.readBytes()), Content.Text(text))
 The app shrinks each photo to 1024 pixels and keeps it in private storage. Deleting a chat deletes its photos. The app doesn't need camera or storage permission, because Android's own camera app and photo picker hand the picture over.
 
 I tested it with a receipt. In **16.2 seconds**, it correctly read the store, date, total and all five items. I asked which item cost the most, and it answered in **5.4 seconds**.
+
+<figure class="shots">
+<img src="/images/pixel-chat/receipt-photo.webp" width="720" height="1470" loading="lazy" alt="Pixel Chat with a photo of a sample grocery receipt and the question What does this receipt say?">
+<img src="/images/pixel-chat/receipt-answer.webp" width="720" height="1470" loading="lazy" alt="Gemma’s answer listing the store, date, five items, tax and total, finished in 14.3 seconds">
+<figcaption>A later run with a made-up sample receipt. This one took 14.3 seconds, and every line is right.</figcaption>
+</figure>
 
 ## The results
 
