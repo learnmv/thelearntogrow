@@ -24,6 +24,10 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/images");
   eleventyConfig.addPassthroughCopy({ "src/favicon.svg": "favicon.svg" });
 
+  // Stonefall, a browser chess game: copied as-is, not processed as a template.
+  eleventyConfig.addPassthroughCopy("src/stonefall");
+  eleventyConfig.ignores.add("src/stonefall/**");
+
   // Newest posts first; drafts (draft: true) are left out of the build.
   eleventyConfig.addCollection("posts", (api) =>
     api

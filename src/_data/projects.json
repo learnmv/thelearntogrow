@@ -1,5 +1,14 @@
 [
   {
+    "name": "Stonefall",
+    "year": "2026",
+    "summary": "A 3D chess game where the pieces are warriors who fight when they capture. Play against Stockfish right in the browser, or against a friend on the same screen. The warriors, the hall and the sounds are all made in code.",
+    "tech": ["three.js", "Stockfish (WebAssembly)", "chess.js"],
+    "links": [
+      { "label": "play", "url": "/stonefall/" }
+    ]
+  },
+  {
     "name": "Pixel Chat",
     "year": "2026",
     "summary": "An Android chat app that runs Google's Gemma 4 E2B model fully offline on a Pixel 7. Built in Kotlin with Jetpack Compose and LiteRT-LM. The model loads in under 20 seconds and generates about 15 tokens per second.",
