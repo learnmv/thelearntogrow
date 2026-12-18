@@ -2,7 +2,7 @@
   {
     "name": "Stonefall",
     "year": "2026",
-    "summary": "A 3D chess game where the pieces are warriors who fight when they capture. Play against Stockfish right in the browser, or against a friend on the same screen. The warriors, the hall and the sounds are all made in code.",
+    "summary": "A 3D chess game where the pieces are warriors who fight when they capture. Play against Stockfish right in the browser, or against a friend on the same screen or online with a shared link. The warriors, the hall and the sounds are all made in code.",
     "tech": ["three.js", "Stockfish (WebAssembly)", "chess.js"],
     "links": [
       { "label": "play", "url": "/stonefall/" }
